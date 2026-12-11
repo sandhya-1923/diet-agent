@@ -6,3 +6,4 @@ conversations.db
 .files/
 mlruns/
 mlflow.db
+chroma/
