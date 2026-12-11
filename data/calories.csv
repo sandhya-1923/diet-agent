@@ -1,0 +1,109 @@
+FoodCategory,FoodItem,per100grams,Cals_per100grams,KJ_per100grams
+Fruits,Banana,100g,89 cal,372 kJ
+Fruits,Apple,100g,52 cal,218 kJ
+Fruits,Mango,100g,60 cal,251 kJ
+Fruits,Orange,100g,47 cal,197 kJ
+Fruits,Papaya,100g,43 cal,180 kJ
+Fruits,Pomegranate,100g,83 cal,347 kJ
+Fruits,Grapes,100g,69 cal,289 kJ
+Fruits,Watermelon,100g,30 cal,126 kJ
+Fruits,Pineapple,100g,50 cal,209 kJ
+Fruits,Guava,100g,68 cal,285 kJ
+Fruits,Strawberries,100g,32 cal,134 kJ
+Fruits,Blueberries,100g,57 cal,238 kJ
+Fruits,Avocado,100g,160 cal,669 kJ
+Fruits,Dates,100g,282 cal,1180 kJ
+Fruits,Coconut (fresh),100g,354 cal,1481 kJ
+Vegetables,Spinach,100g,23 cal,96 kJ
+Vegetables,Potato (boiled),100g,87 cal,364 kJ
+Vegetables,Sweet Potato,100g,86 cal,360 kJ
+Vegetables,Tomato,100g,18 cal,75 kJ
+Vegetables,Onion,100g,40 cal,167 kJ
+Vegetables,Carrot,100g,41 cal,172 kJ
+Vegetables,Cucumber,100g,15 cal,63 kJ
+Vegetables,Cauliflower,100g,25 cal,105 kJ
+Vegetables,Cabbage,100g,25 cal,105 kJ
+Vegetables,Peas (green),100g,81 cal,339 kJ
+Vegetables,Capsicum,100g,20 cal,84 kJ
+Vegetables,Brinjal (Eggplant),100g,25 cal,105 kJ
+Vegetables,Okra (Bhindi),100g,33 cal,138 kJ
+Vegetables,Broccoli,100g,34 cal,142 kJ
+Vegetables,Mushrooms,100g,22 cal,92 kJ
+Vegetables,Pumpkin,100g,26 cal,109 kJ
+Cereals,White Rice (cooked),100g,130 cal,544 kJ
+Cereals,Brown Rice (cooked),100g,111 cal,464 kJ
+Cereals,Oats (dry),100g,389 cal,1628 kJ
+Cereals,Oatmeal (cooked),100g,71 cal,297 kJ
+Cereals,Wheat Flour (atta),100g,340 cal,1423 kJ
+Cereals,Roti (chapati),100g,297 cal,1243 kJ
+Cereals,Poha (cooked),100g,130 cal,544 kJ
+Cereals,Upma,100g,120 cal,502 kJ
+Cereals,Semolina (suji),100g,360 cal,1506 kJ
+Cereals,Cornflakes,100g,357 cal,1494 kJ
+Cereals,Muesli,100g,340 cal,1423 kJ
+Cereals,Quinoa (cooked),100g,120 cal,502 kJ
+Cereals,Bread (white),100g,265 cal,1109 kJ
+Cereals,Bread (whole wheat),100g,247 cal,1033 kJ
+Cereals,Pasta (cooked),100g,131 cal,548 kJ
+Cereals,Idli,100g,130 cal,544 kJ
+Cereals,Dosa (plain),100g,168 cal,703 kJ
+Cereals,Paratha (plain),100g,326 cal,1364 kJ
+Dairy,Milk (whole),100g,61 cal,255 kJ
+Dairy,Milk (skimmed),100g,34 cal,142 kJ
+Dairy,Curd (Dahi),100g,61 cal,255 kJ
+Dairy,Greek Yogurt,100g,59 cal,247 kJ
+Dairy,Paneer,100g,265 cal,1109 kJ
+Dairy,Cheese (cheddar),100g,403 cal,1686 kJ
+Dairy,Butter,100g,717 cal,3000 kJ
+Dairy,Ghee,100g,900 cal,3766 kJ
+Dairy,Buttermilk (chaas),100g,40 cal,167 kJ
+Dairy,Cottage Cheese (low fat),100g,98 cal,410 kJ
+Protein,"Egg (whole, boiled)",100g,155 cal,649 kJ
+Protein,Egg White,100g,52 cal,218 kJ
+Protein,Chicken Breast (cooked),100g,165 cal,690 kJ
+Protein,Chicken Curry,100g,140 cal,586 kJ
+Protein,Fish (rohu),100g,97 cal,406 kJ
+Protein,Salmon,100g,208 cal,870 kJ
+Protein,Tofu,100g,76 cal,318 kJ
+Protein,Whey Protein Powder,100g,400 cal,1674 kJ
+Protein,Mutton (cooked),100g,258 cal,1079 kJ
+Pulses,Moong Dal (cooked),100g,105 cal,439 kJ
+Pulses,Toor Dal (cooked),100g,116 cal,485 kJ
+Pulses,Chana Dal (cooked),100g,164 cal,686 kJ
+Pulses,Chickpeas (boiled),100g,164 cal,686 kJ
+Pulses,Rajma (boiled),100g,127 cal,531 kJ
+Pulses,Black Lentils (cooked),100g,116 cal,485 kJ
+Pulses,Soybean (boiled),100g,173 cal,724 kJ
+Pulses,Sprouts (moong),100g,30 cal,126 kJ
+Nuts and Seeds,Almonds,100g,579 cal,2423 kJ
+Nuts and Seeds,Cashews,100g,553 cal,2314 kJ
+Nuts and Seeds,Walnuts,100g,654 cal,2736 kJ
+Nuts and Seeds,Peanuts,100g,567 cal,2372 kJ
+Nuts and Seeds,Peanut Butter,100g,588 cal,2460 kJ
+Nuts and Seeds,Chia Seeds,100g,486 cal,2033 kJ
+Nuts and Seeds,Flax Seeds,100g,534 cal,2234 kJ
+Nuts and Seeds,Pistachios,100g,560 cal,2343 kJ
+Nuts and Seeds,Raisins,100g,299 cal,1251 kJ
+Oils and Sweeteners,Olive Oil,100g,884 cal,3699 kJ
+Oils and Sweeteners,Coconut Oil,100g,862 cal,3607 kJ
+Oils and Sweeteners,Sugar,100g,387 cal,1619 kJ
+Oils and Sweeteners,Honey,100g,304 cal,1272 kJ
+Oils and Sweeteners,Jaggery,100g,383 cal,1602 kJ
+Snacks and Sweets,Samosa,100g,262 cal,1096 kJ
+Snacks and Sweets,Gulab Jamun,100g,325 cal,1360 kJ
+Snacks and Sweets,Jalebi,100g,380 cal,1590 kJ
+Snacks and Sweets,Potato Chips,100g,536 cal,2243 kJ
+Snacks and Sweets,Biscuits (digestive),100g,480 cal,2008 kJ
+Snacks and Sweets,Dark Chocolate,100g,546 cal,2284 kJ
+Snacks and Sweets,Ice Cream (vanilla),100g,207 cal,866 kJ
+Snacks and Sweets,Pizza (cheese),100g,266 cal,1113 kJ
+Snacks and Sweets,Burger (veg),100g,230 cal,962 kJ
+Snacks and Sweets,French Fries,100g,312 cal,1305 kJ
+Snacks and Sweets,Makhana (fox nuts),100g,347 cal,1452 kJ
+Beverages,Tea with milk and sugar,100g,45 cal,188 kJ
+Beverages,Black Coffee,100g,2 cal,8 kJ
+Beverages,Coffee with milk and sugar,100g,50 cal,209 kJ
+Beverages,Orange Juice,100g,45 cal,188 kJ
+Beverages,Coconut Water,100g,19 cal,79 kJ
+Beverages,Cola,100g,42 cal,176 kJ
+Beverages,Lassi (sweet),100g,90 cal,377 kJ

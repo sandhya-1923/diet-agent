@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: nutrition-helper
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt && python rag_setup/create_chroma_db.py
+    startCommand: cd multi_agent_chatbot && chainlit run agentic_chatbot.py --port 10000 --host 0.0.0.0
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.5
+      - key: DEFAULT_MODEL
+        value: gpt-5-nano
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: EXA_API_KEY
+        sync: false
+      - key: CHAINLIT_AUTH_SECRET
+        sync: false
+      - key: CHAINLIT_USERNAME
+        sync: false
+      - key: CHAINLIT_PASSWORD
+        sync: false
