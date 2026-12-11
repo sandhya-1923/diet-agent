@@ -1,4 +1,4 @@
-"""Nutrition Helper: all agents, tools and the guardrail.
+﻿"""Nutrition Helper: all agents, tools and the guardrail.
 
 Flow:  user -> food_topic_guardrail -> Breakfast Advisor (orchestrator)
          |- Breakfast Planner      (agent used as a tool)
@@ -30,7 +30,7 @@ ROOT = Path(__file__).resolve().parent.parent
 load_dotenv(ROOT / ".env")
 load_dotenv()  # also honour a .env in the working directory
 
-MODEL = os.getenv("DEFAULT_MODEL", "gpt-5-nano")
+MODEL = os.getenv("OPENAI_DEFAULT_MODEL", "gpt-5-nano")
 EXA_TIMEOUT = 200  # Exa can be slow under load; a short timeout made searches fail
 SETTINGS = ModelSettings(reasoning=Reasoning(effort="low"))
 
