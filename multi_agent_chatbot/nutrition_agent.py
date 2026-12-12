@@ -30,9 +30,9 @@ ROOT = Path(__file__).resolve().parent.parent
 load_dotenv(ROOT / ".env")
 load_dotenv()  # also honour a .env in the working directory
 
-MODEL = os.getenv("OPENAI_DEFAULT_MODEL", "gpt-5-nano")
+MODEL = os.getenv("OPENAI_DEFAULT_MODEL", "gpt-4.1-mini")
 EXA_TIMEOUT = 200  # Exa can be slow under load; a short timeout made searches fail
-SETTINGS = ModelSettings(reasoning=Reasoning(effort="low"))
+SETTINGS = ModelSettings()
 
 # --------------------------------------------------------------------------- RAG
 CHROMA_PATH = ROOT / "chroma"
